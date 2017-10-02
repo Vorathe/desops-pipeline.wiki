@@ -28,7 +28,20 @@ Test and validate new features and get them into the hands of users sooner so th
 
 Using the tools and methods provided by DevOps, we can respond much faster to breaking changes, bugs and feature refinement.
 
-The Design process is historically the least integrated into in software delivery.
+Often we get it wrong, and that's **great**! It means we get to fix the problem and perhaps learn how to do it better.
+
+
+## The Problem
+
+In software delivery, design is generally the least integrated in the development life cycle. There are many reasons why this is currently the way most of the industry works, but we can do better.
+
+### Wagile and the Handoff
+
+Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. This is not inherently a bad process, but it can lead to breakdowns in communication across key teams. If we are not explicitly managing communications in a way that is transparent and accessible failure is likely in our future.
+
+### Making Quality Software Is Hard
+
+WIP
 
 [1]: https://en.wikipedia.org/wiki/DevOps
 [2]: https://en.wikipedia.org/wiki/DevOps#Goals
