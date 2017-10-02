@@ -2,7 +2,7 @@
 
 Operations are soul of a well run project or product team. They enable the workforce to produce artifacts far greater than the sum of its parts. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to that change.  
 
-As we continue pushing technology forward, we should evaluate and re-think our processes which contribute to a healthy product development life cycle, and happier users.
+As technology continues to leap forward, re-evaluating processes which contribute to a healthy product development life cycle, is paramount to a sound organization.
 
 ## Why DesOps?
 
