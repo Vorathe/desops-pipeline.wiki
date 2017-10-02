@@ -22,22 +22,25 @@ DevOps is a software engineering practice that aims at unifying software develop
 
 ##### Deployment Frequency & Speed
 
-Test and validate new features and get them into the hands of users sooner so that the iteration process can work out any unwanted side-effects. This generally lends itself to higher quality and better tested software.
+Test and validate new features and get them into the hands of users sooner, so that the iteration process can work out any unwanted side-effects. This generally lends itself to higher quality and better tested software.
 
 ##### Fail Fast and Fail Hard
 
-Using the tools and methods provided by DevOps, we can respond much faster to breaking changes, bugs and feature refinement.
+Using the tools and methods provided by DevOps, responding much faster to breaking changes, bugs and feature refinement.
 
-Often we get it wrong, and that's **great**! It means we get to fix the problem and perhaps learn how to do it better.
+Often we get it wrong, and that's **great**! It means there's an opportunity to explore why and learn how to avoid that pitfall next time around.
 
 
 ## The Problem
 
-In software delivery, design is generally the least integrated in the development life cycle. There are many reasons why this is currently the way most of the industry works, but we can do better.
+In software delivery, design is generally the least integrated in the development life cycle. At a lot of organizations, design is not only physically separate from development, but operationally as well. This creates communication impediments, rework / churn due to misunderstood requirements, missed opportunities for better cross-team solutions, lack of dogfooding <sup>[3]</sup>.
+
+The best teams rely on one another to succeed, not a middle-man to herd them together.
+
 
 ### Wagile and the Handoff
 
-Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. This is not inherently a bad process, but it can lead to breakdowns in communication across key teams. If we are not explicitly managing communications in a way that is transparent and accessible failure is likely in our future.
+Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. This is not inherently a bad process, but it can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
 
 ### Making Quality Software Is Hard
 
@@ -45,3 +48,4 @@ WIP
 
 [1]: https://en.wikipedia.org/wiki/DevOps
 [2]: https://en.wikipedia.org/wiki/DevOps#Goals
+[3]: https://en.wikipedia.org/wiki/Eating_your_own_dog_food
