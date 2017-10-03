@@ -8,7 +8,9 @@ Design operations is one adaptation that seeks to improve how design artifacts a
 
 Operations in software could be described as a set of blueprints for how artifacts are delivered and consumed. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
-At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one or the other or ideally both until they can accommodate each other. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties. In short, each team may make exceptions in order to accommodate the other, affecting the teams output velocity and quality.
+At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one or the other or ideally both until they can accommodate each other. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties.
+
+In short, each team may make exceptions in order to accommodate the other, affecting the teams output velocity and quality.
 
 This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
 
