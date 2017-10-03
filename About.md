@@ -1,6 +1,6 @@
 # Design Operations
 
-Operations are the soul of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and of higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change.
+Operations are at the center of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and of higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change.
 
 Design operations is one adaptation that seeks to improve how design artifacts are delivered and maintained in software.
 
