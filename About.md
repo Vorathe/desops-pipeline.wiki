@@ -4,7 +4,7 @@ Operations are at the center of a well run project or product team. They enable 
 
 ## Why DesOps?
 
-Operations in software could be described as a set of blueprints for how artifacts are delivered, and maintained. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
+Operations in software could be described as a set of blueprints for how artifacts are delivered and maintained. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
 At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one or the other or ideally both until they can accommodate each other.
 
