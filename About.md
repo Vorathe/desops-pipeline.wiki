@@ -37,7 +37,7 @@ Software design is least integrated with the software development process, while
 
 Today software and the processes it employs around it continue to push our capabilities forward. We're capable of building applications better than ever before. The tools we use to design are improving and becoming more efficient. The business of making software is becoming much more dynamic, and delivery is speeding up. DevOps was born in part due to the demand for software at scale and faster feature delivery.
 
-For developers, this has spawned a massive ecosystem of tools centered around creating efficiency; code modularity and code reuse, separation of concerns, modern version control systems, continuous integration, package managers, libraries, plugins and frameworks, etc.
+For developers, this has spawned a massive ecosystem of tools centered around creating efficiency; code modularity and code reuse, separation of concerns, modern version control systems, systems automation, continuous integration, containerization, package managers, libraries, plugins and frameworks, etc.
 
 Designers have to be more creative with how they keep up with the pace of the industry. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually.
 
