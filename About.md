@@ -45,7 +45,7 @@ WIP
 
 Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
 
-Software design often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture, and potentially creating a more cohesive and seamless design.
+Software design often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture throughout its life-cycle, and potentially creating a more cohesive and seamless design.
 
 ### Making Quality Software Is Hard
 
