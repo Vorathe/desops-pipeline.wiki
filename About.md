@@ -28,10 +28,9 @@ Test and validate new features and get them into the hands of users sooner, so t
 
 ##### Fail Fast and Fail Hard
 
-Using the tools and methods provided by DevOps, responding much faster to breaking changes, bugs and feature refinement.
+Using the tools and methods provided by DevOps makes failing less painful, because there are processes in place to resolve issues in a very systemic way. This enables teams to more efficiently solve the task at hand.
 
-Often we get it wrong, and that's **great**! It means there's an opportunity to explore why and learn how to avoid that pitfall next time around.
-
+Failure is fundamental to the solution, whatever it may be.
 
 ## The Problem
 
