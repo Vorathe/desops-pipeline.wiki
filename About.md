@@ -32,7 +32,7 @@ Using the tools and methods provided by DevOps makes failing less painful, becau
 
 Failure is fundamental to the solution, whatever it may be.
 
-## The Problem
+## Understanding The Problem
 
 WIP
 
