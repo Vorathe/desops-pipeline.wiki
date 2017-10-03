@@ -8,7 +8,7 @@ Operations in software could be described as a set of blueprints for how artifac
 
 At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one or the other or ideally both until they can accommodate each other.
 
-This journey can be quite inefficient, but we can do better by applying principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
+This journey can be quite inefficient, and we can do better by applying principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
 
 ### Learning from DevOps
 DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model.
