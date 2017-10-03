@@ -50,7 +50,7 @@ Waterfall before agile. This manifests differently depending on the organization
 
 WIP
 
-### Getting Started with DesOps
+## Getting Started with DesOps
 
 WIP
 
