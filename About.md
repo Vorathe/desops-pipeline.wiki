@@ -12,13 +12,8 @@ At most organizations, design is intentionally separated from development, with 
 
 This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
 
-#### Teams & Culture
-
-WIP
-
 ### Learning from DevOps
 DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model.
-
 
 #### Goals of DevOps <sup>[2]</sup>
 
@@ -47,6 +42,10 @@ WIP
 Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
 
 ### Making Quality Software Is Hard
+
+WIP
+
+#### Teams & Culture
 
 WIP
 
