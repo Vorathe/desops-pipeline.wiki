@@ -35,6 +35,8 @@ Failures along the way are fundamental to a higher quality end-solution.
 
 ## Understanding The Problem
 
+Software design is least integrated with the software development process, while ironically being incredibly important in said process.
+
 WIP
 
 ### Wagile and the Handoff
