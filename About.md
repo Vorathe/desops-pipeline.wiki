@@ -44,7 +44,7 @@ WIP
 
 ### Wagile and the Handoff
 
-Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. This is not inherently a bad process, but it can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
+Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
 
 ### Making Quality Software Is Hard
 
