@@ -54,6 +54,10 @@ WIP
 
 WIP
 
+#### Goals of DesOps
+
+WIP
+
 [1]: https://en.wikipedia.org/wiki/DevOps
 [2]: https://en.wikipedia.org/wiki/DevOps#Goals
 [3]: https://en.wikipedia.org/wiki/Eating_your_own_dog_food
