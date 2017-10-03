@@ -1,14 +1,16 @@
 # Design Operations
 
-Operations are soul of a well run project or product team. They enable the workforce to produce artifacts far greater than the sum of its parts. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to that change.
+Operations are soul of a well run project or product team. They enable the workforce to produce and artifacts with greater confidence and higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change.
+
+Design operations is one adaptation that seeks to improve or create integrations into development work streams.
 
 ## Why DesOps?
 
-Operations in software projects could be described as a set of blueprints. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
+Operations in software projects could be described as a set of blueprints for how artifacts are delivered and consumed. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
-At most organizations, design is intentionally separated from development, with their own guidelines and practices. This could be described as trying to force a square peg through a round hole, except it has be made to fit. In order to do that we have to slowly shave away at the hole until it's big enough to fit a square peg. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties.
+At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it has be made to fit. In order to do that we have to slowly shave away at the hole until it's big enough to fit a square peg. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties.
 
-This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles can help teams speak a similar language, which can vastly improve inefficiencies.
+This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
 
 #### Teams & Culture
 
