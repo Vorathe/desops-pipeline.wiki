@@ -36,7 +36,7 @@ Test and validate new features and get them into the hands of users sooner, so t
 
 Using the tools and methods provided by DevOps makes failing less painful, because there are processes in place to resolve issues in a very systemic way. This enables teams to more efficiently solve the task at hand.
 
-Failure is fundamental to the solution, whatever it may be.
+Failures along the way are fundamental to a higher quality end-solution.
 
 ## Understanding The Problem
 
