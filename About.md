@@ -11,7 +11,7 @@ At most organizations, design is intentionally separated from development, with 
 This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>
 
 ### Learning from DevOps
-DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model, but the short answer is undoubtedly **yes**.
+DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model.
 
 
 #### Goals of DevOps <sup>[2]</sup>
