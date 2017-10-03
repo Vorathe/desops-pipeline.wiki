@@ -8,7 +8,7 @@ Operations in software projects could be described as a set of blueprints. Those
 
 At most organizations, design is intentionally separated from development, with their own guidelines and practices. This could be described as trying to force a square peg through a round hole, except it has be made to fit. In order to do that we have to slowly shave away at the hole until it's big enough to fit a square peg. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties.
 
-This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles can help teams speak a similar language, which makes it easier to 
+This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles can help teams speak a similar language, which can vastly improve inefficiencies.
 
 #### Teams & Culture
 
