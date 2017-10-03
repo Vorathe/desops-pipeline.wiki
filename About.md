@@ -1,12 +1,14 @@
 # Design Operations
 
-Operations are soul of a well run project or product team. They enable the workforce to produce artifacts far greater than the sum of its parts. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to that change.  
-
-As technology continues to leap forward, re-evaluating processes which contribute to a healthy product development life cycle, is paramount to a sound organization.
+Operations are soul of a well run project or product team. They enable the workforce to produce artifacts far greater than the sum of its parts. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to that change.
 
 ## Why DesOps?
 
 Operations in software projects could be described as a set of blueprints. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
+
+At most organizations, design is intentionally separated from development, with their own guidelines and practices. This could be described as trying to force a square peg through a round hole, except we have to make it fit. In order make it fit we have to slowly shave away at the hole until it's big enough to fit a square peg. Many meetings and iterations later, the square peg and the round hole might have compromised, making the solution more balanced for both parties.
+
+This journey is quite inefficient, but we can do better by applying the principles learned from DevOps and The Twelve Factor App [4]
 
 ### Learning from DevOps
 DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model, but the short answer is undoubtedly **yes**.
@@ -49,3 +51,4 @@ WIP
 [1]: https://en.wikipedia.org/wiki/DevOps
 [2]: https://en.wikipedia.org/wiki/DevOps#Goals
 [3]: https://en.wikipedia.org/wiki/Eating_your_own_dog_food
+[4]: https://12factor.net/
