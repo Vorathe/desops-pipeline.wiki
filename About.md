@@ -41,7 +41,7 @@ For developers, this has spawned a massive ecosystem of tools centered around cr
 
 Designers have to be more creative with how they keep up with the pace of the industry. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually.
 
-By looking for ways to align with DevOps, DesOps can carving out a path for a more manageable and systemic way of designing software.
+By looking for ways to align with DevOps, DesOps can help create a path for a more manageable and systemic way of designing software.
 
 ### Wagile and the Handoff
 
