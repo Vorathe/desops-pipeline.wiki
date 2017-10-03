@@ -34,10 +34,7 @@ Failure is fundamental to the solution, whatever it may be.
 
 ## The Problem
 
-In software delivery, design is generally the least integrated in the development life cycle. At a lot of organizations, design is not only physically separate from development, but operationally as well. This creates communication impediments, rework / churn due to misunderstood requirements, missed opportunities for better cross-team solutions, lack of dogfooding <sup>[3]</sup>.
-
-The best teams rely on one another to succeed, not a middle-man to herd them together.
-
+WIP
 
 ### Wagile and the Handoff
 
