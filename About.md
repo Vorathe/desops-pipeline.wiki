@@ -2,7 +2,7 @@
 
 Operations are soul of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change.
 
-Design operations is one adaptation that seeks to improve or create integrations into development work streams.
+Design operations is one adaptation that seeks to improve how design artifacts are delivered and supported in software.
 
 ## Why DesOps?
 
