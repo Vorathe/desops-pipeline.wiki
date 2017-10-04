@@ -15,10 +15,10 @@ DevOps is a software engineering practice that aims at unifying software develop
 
 #### Goals of DevOps <sup>[2]</sup>
 
-1. Improved deployment frequency;
-2. Faster time to market;
-3. Lower failure rate of new releases;
-4. Shortened lead time between fixes;
+1. Improved deployment frequency
+2. Faster time to market
+3. Lower failure rate of new releases
+4. Shortened lead time between fixes
 5. Better failure recovery
 
 ##### Deployment Frequency & Speed
