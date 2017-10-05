@@ -12,7 +12,7 @@ How organizations get a handle on this is fundamental to their future and how qu
 
 
 ### Learning from DevOps
-DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model.
+DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>.
 
 #### Goals of DevOps <sup>[2]</sup>
 
