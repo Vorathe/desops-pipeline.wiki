@@ -1,14 +1,15 @@
 # Design Operations
 
-Operations are at the center of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and of higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change. Design operations is one adaptation method that seeks to improve how design artifacts are delivered and maintained in software.
+Operations are at the center of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and of higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change. Design operations is one adaptation method that seeks to improve how design artifacts are managed, delivered and maintained in software.
 
 ## Why DesOps?
 
-Operations in software could be described as a set of blueprints for how artifacts are delivered and maintained. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
+Operations in software could be described as a set of blueprints. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
-At most organizations, design is intentionally separated from development, with their own guidelines and practices. If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one or the other or ideally both until they can accommodate each other.
+If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one, the other or ideally both until they can accommodate each other. This analogy can be applied by taking a top-down view at how software is made today. The number of roles and specialties that amount to a successful software product at scale can be daunting to think about, and all of these roles intersect at some point during the product or project life cycle. From research, to project management, content strategy, to design and engineering, the flow of communication and artifacts compounds. The larger the organization, and the more compartmentalized the teams, the more risk for friction for everyone involved.
 
-This journey can be quite inefficient, and we can do better by applying principles learned from DevOps and The Twelve Factor App <sup>[4]</sup>. These principles may help teams speak a similar language, which can vastly improve inefficiencies.
+How organizations get a handle on this is fundamental to their future and how quickly they can respond to the market.
+
 
 ### Learning from DevOps
 DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>. Should we aim to unify software design and software operations as well? This effort intends to test and refine that model.
@@ -29,7 +30,7 @@ Test and validate new features and get them into the hands of users sooner, so t
 
 Using the tools and methods provided by DevOps makes failing less painful, because there are processes in place to resolve issues in a very systemic way. This enables teams to more efficiently solve the task at hand.
 
-Failures along the way are fundamental to a higher quality end-solution.
+Pivoting on lessons learned along the way are fundamental to a higher quality end-solution.
 
 ## Understanding The Problem
 
@@ -39,13 +40,13 @@ Today software and the processes it employs around it continue to push our capab
 
 For developers, this has spawned a massive ecosystem of tools centered around creating efficiency; code modularity and code reuse, separation of concerns, modern version control systems, systems automation, continuous integration, containerization, package managers, libraries, plugins and frameworks, etc.
 
-Designers must be more creative with how they keep up with the pace of the industry. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually.
+Designers must be more creative with how they keep up with the pace and adapt to new business needs. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually.
 
 By looking for ways to align with DevOps, DesOps can help create a path for a more manageable and systemic way of designing software.
 
 ### Wagile and the Handoff
 
-Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to breakdowns in communication across key teams. If communications are not explicitly managed in a way that is transparent and accessible, failure is likely in the future.
+Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to misalignment and breakdowns in communication across key teams. Communication must be explicitly managed in a way that is transparent and accessible, with strong feedback processes in place.
 
 Software design often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture throughout its life-cycle, and potentially creating a more cohesive and seamless design.
 
