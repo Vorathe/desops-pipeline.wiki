@@ -46,17 +46,13 @@ By looking for ways to align with DevOps, DesOps can help create a path for a mo
 
 ### Wagile and the Handoff
 
-Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to misalignment and breakdowns in communication across key teams. Communication must be explicitly managed in a way that is transparent and accessible, with strong feedback processes in place.
+Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to misalignment and breakdowns in communication across key teams, often resulting in building software that does not live up to the value invested in it. Communication must be explicitly managed in a way that is completely transparent and accessible for everyone involved, with strong feedback processes in place.
 
-Software design often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture throughout its life-cycle, and potentially creating a more cohesive and seamless design.
-
-### Making Quality Software Is Hard
-
-WIP
+Software design, or pieces of that process, often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture throughout its life-cycle, and potentially creating a more cohesive and seamless design, while making less mistakes through rigorous incremental testing and validation. Lean UX and similar methodologies can help set the stage for how to adopt this type of process.
 
 #### Teams & Culture
 
-WIP
+
 
 ## Getting Started with DesOps
 
