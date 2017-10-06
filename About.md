@@ -12,7 +12,7 @@ How organizations get a handle on this is fundamental to their future and how qu
 
 
 ### Learning from DevOps
-DevOps is a software engineering practice that aims at unifying software development (Dev) and software operation (Ops) <sup>[1]</sup>.
+DevOps is a software engineering practice that aims at unifying software development (Dev) and software operations (Ops) <sup>[1]</sup>.
 
 #### Goals of DevOps <sup>[2]</sup>
 
@@ -34,7 +34,7 @@ Pivoting on lessons learned along the way are fundamental to a higher quality en
 
 ## Understanding The Problem
 
-Software design is least integrated with the software development process, while ironically playing an incredibly important role in it.
+Software design is least integrated with software operations, while ironically playing an incredibly important role in it.
 
 Today software and the processes it employs around it continue to push our capabilities forward. We're capable of building applications better than ever before. The tools we use to design and develop are improving and becoming more efficient. The business of making software is becoming much more dynamic, and delivery is speeding up. DevOps was born in part due to the demand for software at scale and faster feature delivery.
 
@@ -48,11 +48,7 @@ By looking for ways to align with DevOps, DesOps can help create a path for a mo
 
 Waterfall before agile. This manifests differently depending on the organization, but silos and hand-offs play a big role. These are not inherently bad processes, but they can lead to misalignment and breakdowns in communication across key teams, often resulting in building software that does not live up to the value invested in it. Communication must be explicitly managed in a way that is completely transparent and accessible for everyone involved, with strong feedback processes in place.
 
-Software design, or pieces of that process, often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This allows the designer(s) to make decisions that influence the software architecture throughout its life-cycle, and potentially creating a more cohesive and seamless design, while making less mistakes through rigorous incremental testing and validation. Lean UX and similar methodologies can help set the stage for how to adopt this type of process.
-
-#### Teams & Culture
-
-
+Software design, or pieces of that process, often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This can help create a path to allow designers to more confidently make decisions that influence the software architecture throughout its life-cycle. With a more informed and scientific approach, creating a more cohesive and seamless design, while making less mistakes through rigorous incremental testing and validation. Lean UX and similar methodologies can help set the stage for how to adopt this type of process.
 
 ## Getting Started with DesOps
 
@@ -62,7 +58,11 @@ WIP
 
 WIP
 
-##### Automation & CI
+##### Automation
+
+WIP
+
+#### Teams & Culture
 
 WIP
 
