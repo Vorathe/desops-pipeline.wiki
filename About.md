@@ -6,7 +6,7 @@ Operations are at the center of a well run project or product team. They enable 
 
 Operations in software could be described as a set of blueprints. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
-If I were to reflect on my own experiences making software, this could be described as trying to force a square peg through a round hole, except it must be made to fit somehow. In order to do that we have to slowly shave away at one, the other or ideally both until they can accommodate each other. This analogy can be applied by taking a top-down view at how software is made today. The number of roles and specialties that amount to a successful software product at scale can be daunting to think about, and all of these roles intersect at some point during the product or project life cycle. From research, to project management, content strategy, to design and engineering, the flow of communication and artifacts compounds. The larger the organization, and the more compartmentalized the teams, the more risk for friction for everyone involved.
+The number of roles and specialties that amount to a successful software product at scale can be daunting to think about, and all of these roles intersect at some point during the product or project life cycle. From research, to project management, content strategy, to design and engineering, the flow of communication and artifacts compounds. The larger the organization, and the more compartmentalized the teams, the more risk for friction for everyone involved.
 
 How organizations get a handle on this is fundamental to their future and how quickly they can respond to the market.
 
