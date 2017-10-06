@@ -40,7 +40,7 @@ Today software and the processes it employs around it continue to push our capab
 
 For developers, this has spawned a massive ecosystem of tools centered around creating efficiency; code modularity and code reuse, separation of concerns, modern version control systems, systems automation, continuous integration, containerization, package managers, libraries, plugins and frameworks, etc.
 
-Designers must be more creative with how they keep up with the pace and adapt to new business needs. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually.
+Designers must be more creative with how they keep up with the pace and adapt to new business needs. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually. Because most of the design process is so manual, it enables the designer to more easily drift away from the original value proposition, through duplication of efforts, work-stream collisions or versioning issues.
 
 By looking for ways to align with DevOps, DesOps can help create a path for a more manageable and systemic way of designing software.
 
