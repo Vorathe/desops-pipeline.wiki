@@ -36,7 +36,7 @@ Pivoting on lessons learned along the way are fundamental to a higher quality en
 
 Software design is least integrated with the software development process, while ironically playing an incredibly important role in it.
 
-Today software and the processes it employs around it continue to push our capabilities forward. We're capable of building applications better than ever before. The tools we use to design are improving and becoming more efficient. The business of making software is becoming much more dynamic, and delivery is speeding up. DevOps was born in part due to the demand for software at scale and faster feature delivery.
+Today software and the processes it employs around it continue to push our capabilities forward. We're capable of building applications better than ever before. The tools we use to design and develop are improving and becoming more efficient. The business of making software is becoming much more dynamic, and delivery is speeding up. DevOps was born in part due to the demand for software at scale and faster feature delivery.
 
 For developers, this has spawned a massive ecosystem of tools centered around creating efficiency; code modularity and code reuse, separation of concerns, modern version control systems, systems automation, continuous integration, containerization, package managers, libraries, plugins and frameworks, etc.
 
