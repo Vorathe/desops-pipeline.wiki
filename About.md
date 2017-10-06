@@ -52,7 +52,7 @@ Software design, or pieces of that process, often must be done upfront, so it's 
 
 ## Getting Started with DesOps
 
-WIP
+Design operations isn't about strong-arming design organizations into becoming more like developers, in fact it sets to liberate design, enabling the designer to not be so concerned about everything all at once, but rather a balanced approach. Understanding the "big picture" isn't always necessary for every designer.
 
 #### Goals of DesOps
 
@@ -70,3 +70,5 @@ WIP
 [2]: https://en.wikipedia.org/wiki/DevOps#Goals
 [3]: https://en.wikipedia.org/wiki/Eating_your_own_dog_food
 [4]: https://12factor.net/
+
+## Sources
