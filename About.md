@@ -87,7 +87,7 @@ The emerging [Sketch Shared Libraries](https://medium.com/ux-power-tools/sketch-
 3. Code generation for all aspects of your brand, including logos / images, color palettes, typography, iconography, and general measurements.
 4. Easily integrates with current development build systems
 
-For more information and a demo of what [Brand.ai] can do, see the [desops-pipeline](https://github.com/Vorathe/desops-pipeline) repository.
+For more information and a demo of what [Brand.ai](https://brand.ai) can do, see the [desops-pipeline](https://github.com/Vorathe/desops-pipeline) repository.
 
 
 #### Teams & Culture
