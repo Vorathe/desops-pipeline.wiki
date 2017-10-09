@@ -108,6 +108,8 @@ WIP
 
 [11 Tips in Design Operations](https://medium.com/amplify-design/tweet-storm-aa283f90ded6)
 
+[Levels of Design Craft](http://www.ghostinthepixel.com/?p=1076)
+
 [Agile : Lean : Design](https://medium.com/amplify-design/agile-lean-design-1251bd8f5ec0)
 
 [A Guide to Successful Design Handoffs](https://blog.marvelapp.com/guide-successful-design-handoffs/)
