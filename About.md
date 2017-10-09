@@ -62,7 +62,7 @@ Program management is front and center of the project or product. It enables tea
 
 ### Design Operations is not DevOps
 
-DevOps, being born from the need to deliver software faster and at scale, has matured to point where its principles can be studied and applied to other aspects software delivery. Design can learn from the processes and systems that enable development to be focused on Continuous Delivery and Continuous Integration (CD / CI) as a starting point for how to being with Design Operations.
+DevOps, being born from the need to deliver software faster and at scale, has matured to point where its principles can be studied and applied to other aspects software delivery. Design can learn from the processes and systems that enable development to be focused on Continuous Delivery and Continuous Integration (CD / CI) as a starting point for how to get started with Design Operations.
 
 
 #### Goals of Design Operations
