@@ -2,7 +2,7 @@
 
 Operations are at the center of a well run project or product team. They enable the workforce to produce artifacts with greater confidence and of higher quality. The more we reflect on how and where we can improve in this rapidly changing environment, the better prepared we'll be to adapt to change. Design operations is one adaptation method that seeks to improve how design artifacts are managed, delivered and maintained in software.
 
-## Why DesOps?
+## Why Design Operations?
 
 Operations in software could be described as a set of blueprints. Those blueprints provide us with a core set of tenets that guide our day-to-day processes.
 
@@ -11,10 +11,10 @@ The number of roles and specialties that amount to a successful software product
 How organizations get a handle on this is fundamental to their future and how quickly they can respond to the market.
 
 
-### Learning from DevOps
+### Learning from Dev Ops
 DevOps is a software engineering practice that aims at unifying software development (Dev) and software operations (Ops) <sup>[1]</sup>.
 
-#### Goals of DevOps <sup>[2]</sup>
+#### Goals of Dev Ops <sup>[2]</sup>
 
 1. Improved deployment frequency
 2. Faster time to market
@@ -42,7 +42,7 @@ For developers, this has spawned a massive ecosystem of tools centered around cr
 
 Designers must be more creative with how they keep up with the pace and adapt to new business needs. While the tools have improved, they're still mostly linear and don't integrate easily with other tools. This creates gaps in capabilities that requires the designer to manage most of their process manually. Because most of the design process is so manual, it enables the designer to more easily drift away from the original value proposition, through duplication of efforts, work-stream collisions or versioning issues.
 
-By looking for ways to align with DevOps, DesOps can help create a path for a more manageable and systemic way of designing software.
+By looking for ways to align with DevOps, Design Operations can help create a path for a more manageable and systemic way of designing software.
 
 ### Wagile and the Handoff
 
@@ -50,15 +50,31 @@ Waterfall before agile. This manifests differently depending on the organization
 
 Software design, or pieces of that process, often must be done upfront, so it's imperative that we consider an operational approach, making choices that align with development goals and mindsets. This can help create a path to allow designers to more confidently make decisions that influence the software architecture throughout its life-cycle. With a more informed and scientific approach, design operations enables our leaders to put systems in place which guide the flow of information and artifacts in a repeatable and scalable way. Lean UX and similar methodologies can help set the stage for how to adopt this type of process.
 
-## Getting Started with DesOps
+## Getting Started with Design Operations
 
-Design operations isn't about strong-arming design organizations into becoming more like developers, in fact it sets to liberate design, enabling the designer to not be so concerned about everything all at once, but rather a balanced approach. Understanding the "big picture" isn't always necessary for every designer.
+Design operations isn't about strong-arming design organizations into becoming more like developers, in fact it sets to liberate design, enabling the designer to not be so concerned about everything all at once, but rather a balanced approach.
 
-#### Goals of DesOps
+Design operations is about scale and efficiency at its core; designing the software pipeline that works for your team as well as for other teams that intersect. Design operations sets to create a new blueprint for how we manage the flow of artifacts at every level, considering the sum of its parts each step of the way. 
 
-WIP
+### Design Operations is not Program Management for Design
 
-##### Automation
+Program management is front and center of the project or product. It enables teams to create a common environment to plan and manage resources. It's also a large part of a well designed operations strategy.
+
+### Design Operations is not Dev Ops
+
+Dev Ops, being born from the need to deliver software faster and at scale, has matured to point where its principles can be studied and applied to other aspects software delivery. Design can learn from the processes and systems that enable development to be focused on Continuous Delivery and Continuous Integration (CD / CI) as a starting point for how to being with Design Operations.
+
+
+#### Goals of Design Operations
+
+1. Setup your design team for ultimate success
+2. Greater level of accountability and ownership
+3. Get to learn as quickly as possible through rigorous testing and validation
+3. Pivot quickly on lessons learned
+4. Leverage software to create and manage software
+5. Reduce risk through compartmentalization
+
+##### Tools & Automation
 
 WIP
 
@@ -72,3 +88,20 @@ WIP
 [4]: https://12factor.net/
 
 ## Sources
+[What is Design Operations and why should you care?](https://medium.com/designer-hangout/what-is-design-operations-and-why-should-you-care-b72f02b47761)
+
+[Design Operations at Airbnb](https://airbnb.design/designops-airbnb/)
+
+[Operationalizing Design Operations](https://medium.com/amplify-design/operationalizing-design-operations-7846a23bc99b)
+
+[Design Operations Summit](http://designopssummit.com/)
+
+[11 Tips in Design Operations](https://medium.com/amplify-design/tweet-storm-aa283f90ded6)
+
+[Agile : Lean : Design](https://medium.com/amplify-design/agile-lean-design-1251bd8f5ec0)
+
+[A Guide to Successful Design Handoffs](https://blog.marvelapp.com/guide-successful-design-handoffs/)
+
+[First attempt at Design Operations](https://medium.com/buildit/first-attempt-at-DesOps-8a9660c37634)
+
+[Design in Tech Report 2017](https://www.slideshare.net/johnmaeda/design-in-tech-report-2017)
