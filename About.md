@@ -76,7 +76,19 @@ Dev Ops, being born from the need to deliver software faster and at scale, has m
 
 ##### Tools & Automation
 
-WIP
+Design tools are beginning to evolve in smarter ways, allowing for deeper integrations with other systems. [Sketch](https://www.sketchapp.com/) now has a vast ecosystem of plugins and other various resources for creating efficiency. 
+
+The emerging [Sketch Shared Libraries](https://medium.com/ux-power-tools/sketch-libraries-how-they-work-and-the-crazy-stuff-you-can-do-with-them-fc10f142ac80) are already helping teams stay in sync with each other by using a single source of truth. However, it still does not integrate well with software operations, like most other tools.
+
+[Brand.ai](https://brand.ai) is a service that allows teams to automate most of their brand management by offering several powerful features:
+
+1. A shared design library, with a sketch plugin for read / write functionality
+2. A web application where teams can view / edit a live design library that automatically updates
+3. Code generation for all aspects of your brand, including logos / images, color palettes, typography, iconography, and general measurements.
+4. Easily integrates with current development build systems
+
+For more information and a demo of what [Brand.ai] can do, see the [desops-pipeline](https://github.com/Vorathe/desops-pipeline) repository.
+
 
 #### Teams & Culture
 
