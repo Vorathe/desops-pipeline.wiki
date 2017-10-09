@@ -88,6 +88,16 @@ WIP
 [4]: https://12factor.net/
 
 ## Sources
+[1 DevOps Wiki](https://en.wikipedia.org/wiki/DevOps)
+
+[2 DevOps Goals](https://en.wikipedia.org/wiki/DevOps#Goals)
+
+[3 Eating Your Own Dog Food](https://en.wikipedia.org/wiki/Eating_your_own_dog_food)
+
+[4 Twelve factor App](https://12factor.net/)
+
+### Further Reading
+
 [What is Design Operations and why should you care?](https://medium.com/designer-hangout/what-is-design-operations-and-why-should-you-care-b72f02b47761)
 
 [Design Operations at Airbnb](https://airbnb.design/designops-airbnb/)
