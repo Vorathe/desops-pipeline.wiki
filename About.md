@@ -60,9 +60,9 @@ Design operations is about scale and efficiency at its core; designing the softw
 
 Program management is front and center of the project or product. It enables teams to create a common environment to plan and manage resources. It's also a large part of a well designed operations strategy.
 
-### Design Operations is not Dev Ops
+### Design Operations is not DevOps
 
-Dev Ops, being born from the need to deliver software faster and at scale, has matured to point where its principles can be studied and applied to other aspects software delivery. Design can learn from the processes and systems that enable development to be focused on Continuous Delivery and Continuous Integration (CD / CI) as a starting point for how to being with Design Operations.
+DevOps, being born from the need to deliver software faster and at scale, has matured to point where its principles can be studied and applied to other aspects software delivery. Design can learn from the processes and systems that enable development to be focused on Continuous Delivery and Continuous Integration (CD / CI) as a starting point for how to being with Design Operations.
 
 
 #### Goals of Design Operations
